@@ -1,0 +1,1 @@
+- [map](https://www.npmjs.com/package/@set-state/map)
